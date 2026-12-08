@@ -1,14 +1,13 @@
-Weekly check of state DOT product lists, 2026-12-01.
+Weekly check of state DOT product lists, 2026-12-08.
 
 ## Lists that changed (re-review luminaire entries)
 
-- [ ] **CA** – [Authorized Materials Lists - LED Luminaires (R1-R4; R11, R12 and Intersections)](https://mets.dot.ca.gov/aml/LED.php?type=2&print=yes)
 - [ ] **FL** – [Approved Product List (APL) - 715-005 LED Luminaire (Conventional), 715-006 LED Luminaire (High Mast), 715-007 LED Luminaire (Sign)](https://path.fdot.gov/ProductTypes/Index/611)
+- [ ] **GA** – [No luminaire QPL; QPL-52 (poles/standards, rev Jul 19 2023), QPL-57 (high mast lowering systems, rev May 16 2024)](https://www.dot.ga.gov/PartnerSmart/Materials/Documents/qpl57.pdf)
 - [ ] **IA** – [MAPLE (Materials Approved Products Listing Enterprise); no roadway luminaire approved list found](https://maple.iowadot.gov)
 - [ ] **MA** – [Qualified Construction Materials List (QCML)](https://www.mass.gov/lists/qualified-construction-materials-list-qcml)
 - [ ] **NE** – [Nebraska Qualified Material Vendors List - Luminaires (SSRS report); also NDOT Approved Products List (APL)](https://dot.nebraska.gov/business-center/materials/)
 - [ ] **OH** – [Office of Materials Management Qualified Products List (QPL)](https://www.dot.state.oh.us/Divisions/ConstructionMgt/Materials/Pages/QPL.aspx)
-- [ ] **OK** – [Traffic Approved Products List](https://oklahoma.gov/odot/business-center/traffic-approved-products-list.html)
 - [ ] **PA** – [Bulletin 15 (Publication 35) Qualified Products List for Construction - Section 1101.06(c) Arm Mount Luminaires - LED - (Cobra Head)](https://docs.penndot.pa.gov/public/Bureaus/BOCM/BOCM_MTD_LAB/Publications/PUB_35/Current_Edition/Bulletin15.pdf)
 - [ ] **UT** – [UDOT Authorized Products List (APL)](https://app.udot.utah.gov/prod/mat/f?p=244:1)
 - [ ] **VT** – [Approved Materials, Products, Producers, & Laboratories (AMPPL)](https://vtrans.vermont.gov/highway/construct-material/test-cert/certification/approved-products-and-advanced-certifications)
